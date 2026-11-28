@@ -1,0 +1,6 @@
+RUN face_phase2/analyze.py .
+done
+EXIT 0 face_phase2/analyze.py .
+RUN face_phase2/sensitivity.py .
+alpha identity verified on every matrix
+EXIT 0 face_phase2/sensitivity.py .

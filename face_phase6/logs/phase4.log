@@ -1,0 +1,18 @@
+RUN face_phase4/analyze.py . face_phase4
+Kramer:                     shared_face  ...  private_fraction_face_specific
+target group                     ...                                
+F      adult_men          0.267  ...                           0.451
+       adult_women        0.252  ...                           0.464
+       all                0.245  ...                           0.484
+M      adult_men          0.199  ...                           0.518
+       adult_women        0.283  ...                           0.426
+       all                0.252  ...                           0.482
+
+[6 rows x 5 columns]
+Roth:         0    1   2   3         4         5         6         7         8
+0     all  482  58  59  0.379668  0.118257  0.464544  0.675913  0.599035
+1   women  213  26  25  0.295775  0.122066  0.357345  0.616347  0.552039
+2     men  269  32  34  0.446097  0.115242  0.520603  0.712206  0.633270
+3  group1  170  19  19  0.294118  0.082353  0.471259  0.652597  0.611855
+done
+EXIT 0 face_phase4/analyze.py . face_phase4

@@ -1,0 +1,70 @@
+RUN face_audit/audit.py .
+/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/tmp/faceclean/face_audit/audit.py:57: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  y=test[rng.choice(len(test),k,replace=False)][:,j].mean(0);panel.append([name,it,typ,k,np.corrcoef(y,mu[j])[0,1],spearmanr(y,mu[j]).statistic,np.mean(abs(y-mu[j]))])
+tail completed London
+tail completed London all women
+tail completed Lee
+tail completed Kočnar
+tail completed Jaeger
+tail completed Kleisner
+tail completed Fiala Cameroon
+tail completed Fiala Turkey
+done
+EXIT 0 face_audit/audit.py .
+RUN face_audit/bilateral.py .
+                       auc   brier
+C      model                      
+0.1    add_private  0.5549  0.1130
+       baseline     0.5000  0.1109
+       consensus    0.5862  0.1118
+       min          0.7427  0.1073
+       product      0.7251  0.1130
+       ratings      0.6991  0.1088
+1.0    add_private  0.5830  0.1182
+       baseline     0.5000  0.1109
+       consensus    0.5915  0.1143
+       min          0.7427  0.1095
+       product      0.7251  0.1132
+       ratings      0.6991  0.1101
+10.0   add_private  0.5870  0.1201
+       baseline     0.5000  0.1109
+       consensus    0.5926  0.1152
+       min          0.7427  0.1100
+       product      0.7251  0.1132
+       ratings      0.6991  0.1103
+1000.0 add_private  0.5871  0.1204
+       baseline     0.5000  0.1109
+       consensus    0.5937  0.1153
+       min          0.7427  0.1101
+       product      0.7251  0.1132
+       ratings      0.6991  0.1104
+     C       model  event   n    auc  brier
+   0.1    baseline pooled 213 0.4088 0.1091
+   0.1   consensus pooled 213 0.4644 0.1097
+   0.1 add_private pooled 213 0.4731 0.1108
+   0.1     ratings pooled 213 0.6045 0.1075
+   0.1         min pooled 213 0.6500 0.1062
+   0.1     product pooled 213 0.6343 0.1130
+   1.0    baseline pooled 213 0.4088 0.1091
+   1.0   consensus pooled 213 0.4944 0.1120
+   1.0 add_private pooled 213 0.5136 0.1155
+   1.0     ratings pooled 213 0.6121 0.1091
+   1.0         min pooled 213 0.6745 0.1092
+   1.0     product pooled 213 0.6357 0.1133
+  10.0    baseline pooled 213 0.4088 0.1091
+  10.0   consensus pooled 213 0.4998 0.1130
+  10.0 add_private pooled 213 0.5193 0.1174
+  10.0     ratings pooled 213 0.6115 0.1094
+  10.0         min pooled 213 0.6745 0.1099
+  10.0     product pooled 213 0.6357 0.1133
+1000.0    baseline pooled 213 0.4088 0.1091
+1000.0   consensus pooled 213 0.5006 0.1131
+1000.0 add_private pooled 213 0.5191 0.1177
+1000.0     ratings pooled 213 0.6115 0.1095
+1000.0         min pooled 213 0.6745 0.1100
+1000.0     product pooled 213 0.6357 0.1133
+EXIT 0 face_audit/bilateral.py .

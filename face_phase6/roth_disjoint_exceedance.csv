@@ -1,0 +1,5 @@
+sex,actor_sd,draws,fraction_null_ge_observed_auc,fraction_null_ge_observed_brier,fraction_all_events
+F,0.0,240,0.041666666666666664,0.058333333333333334,1.0
+F,0.75,240,0.06666666666666667,0.0625,1.0
+M,0.0,240,0.1625,0.0875,1.0
+M,0.75,240,0.19583333333333333,0.1125,1.0

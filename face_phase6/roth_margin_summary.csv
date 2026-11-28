@@ -1,0 +1,3 @@
+sex,observed,null_mean,lower,upper,draws,at_least_observed,smoothed_fraction
+F,249.0,234.7305,223.0,246.0,4000,34,0.008747813046738315
+M,530.0,513.7935,505.0,523.0,4000,2,0.0007498125468632841
