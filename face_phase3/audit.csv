@@ -1,0 +1,6 @@
+study,raw_rows,raw_raters,raw_faces,under18_rows,invalid_rows,other_rows,duplicate_pairs,clean_rows,clean_raters,clean_faces,unknown_age_rows,unknown_orientation_rows
+Kocnar,45780,763,120,0,4,0,0,45776,763,120,45776,45776
+Jaeger,26460,441,1020,0,0,0,0,26460,441,1020,0,26460
+Fiala,30725,1370,559,5366,0,0,0,25359,1262,559,0,16515
+Kleisner,75386,777,195,480,0,390,0,74516,768,195,0,74516
+Wassiliwizky,30400,80,190,0,0,0,15200,15200,80,190,0,0

@@ -1,0 +1,6 @@
+dataset,raters,faces,observed_min,observed_max,unknown_age_records,unknown_orientation_records
+Kočnar,448,60,1.0,7.0,26877,26877
+Jaeger,207,491,0.0,10.0,0,5956
+Kleisner,546,89,0.0,100.0,0,24101
+Fiala Cameroon,79,100,1.0,7.0,0,0
+Fiala Turkey,860,115,1.0,7.0,0,6675
