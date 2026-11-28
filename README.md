@@ -1,6 +1,6 @@
 # Shared Standards, Private Tastes — reproducibility materials
 
-This repository contains the computational materials for reproducing the secondary analyses and scientific figures. It does not contain the article, previous manuscript drafts or supplementary article text. Original participant-level source data and photographs are not redistributed. The research was developed iteratively with AI assistance and human direction; it is exploratory and not externally preregistered. Computational reproducibility is not independent scientific validation.
+This repository contains the computational materials for reproducing the secondary analyses and scientific figures. It does not contain the article, previous manuscript drafts or supplementary article text. Original participant-level source data and photographs are not redistributed. The research is exploratory and not externally preregistered. Computational reproducibility is not independent scientific validation.
 
 ## Repository layout
 
