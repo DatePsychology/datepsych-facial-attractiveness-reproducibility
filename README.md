@@ -51,6 +51,7 @@ python face_publication_v2/summary_diagnostics.py
 python face_publication_v2/make_figures_v2.py .
 python face_publication_v3/review_checks.py /path/to/source_inputs .
 python face_publication_v3/make_figures_v3.py .
+python face_publication_v3/make_figures_final.py .
 ```
 
 The focused commands were executed successfully in the previous analysis stages. See the version-specific READMEs for details. The wrapper does not automatically run the v2 and v3 commands; when using a fresh work tree, copy those two directories from the repository into that tree first. The supplied aggregate outputs also support figure regeneration without the raw data.
@@ -60,3 +61,7 @@ The focused commands were executed successfully in the previous analysis stages.
 During Phase 6, all six source hashes matched. All nine historical commands succeeded in a fresh directory with the pinned installed environment; 78 of 79 regenerated CSV/PNG files were byte-identical, and one matched within floating-point tolerance. All eight original figures reproduced exactly. The unchanged source manifest was the additional file in the comparison. The final focused analyses were executed separately. The complete portable workflow has not been independently tested on another machine.
 
 The technical evidence ledger in `face_publication_v3/claim_ledger.md` links findings to the corresponding numerical outputs and records interpretive limitations. The original Alexander ICC implementation remains unverified. Conditional split quantiles and simulation ranges are not population confidence intervals. Source datasets remain subject to their original licenses and terms. Do not redistribute them without checking the relevant permissions.
+
+## Publication figure layout
+
+The final figure-polishing script regenerates five figures from the unchanged aggregate CSVs; the other five are unchanged. Figure S1 is `07_repeat.png`, and Figure S2 is `08_dating.png`, both under `face_publication_v3/figures/`. Run the polishing script after the historical figure scripts to retain the publication layouts. No numerical results were modified.
