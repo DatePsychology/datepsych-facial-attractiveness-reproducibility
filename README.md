@@ -65,3 +65,7 @@ The technical evidence ledger in `face_publication_v3/claim_ledger.md` links fin
 ## Publication figure layout
 
 The final figure-polishing script regenerates five figures from the unchanged aggregate CSVs; the other five are unchanged. Figure S1 is `07_repeat.png`, and Figure S2 is `08_dating.png`, both under `face_publication_v3/figures/`. Run the polishing script after the historical figure scripts to retain the publication layouts. No numerical results were modified.
+
+### Final typography-standardized publication figures
+
+Regenerate all ten publication figures from the unchanged archived aggregate tables with `python face_publication_v3/make_figures_typography.py .` from the repository root. This is the current publication styling and supersedes the earlier figure-only renderings in `face_publication_v3/figures/`. No numerical results, estimands, source data, or statistical analysis scripts have changed. Earlier generation scripts remain for provenance.
